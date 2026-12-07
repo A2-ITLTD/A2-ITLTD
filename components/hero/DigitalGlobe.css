@@ -80,11 +80,7 @@
 .digital-globe-loading__sphere::before {
   position: absolute;
   inset: 7%;
-  border: 1px solid rgb(96 165 250 / 30%);
-  border-radius: 50%;
   background:
-    radial-gradient(ellipse at 36% 32%, transparent 0 24%, rgb(34 211 238 / 55%) 25% 25.6%, transparent 26%),
-    radial-gradient(ellipse at 60% 55%, transparent 0 31%, rgb(96 165 250 / 45%) 31.5% 32%, transparent 32.5%),
     repeating-linear-gradient(0deg, transparent 0 21px, rgb(96 165 250 / 20%) 22px, transparent 23px),
     repeating-linear-gradient(90deg, transparent 0 24px, rgb(96 165 250 / 16%) 25px, transparent 26px);
   content: "";

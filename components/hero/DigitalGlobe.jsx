@@ -207,7 +207,7 @@ function GlobeScene({ reducedMotion, compact }) {
   const pointerActive = useRef(false);
   const { size } = useThree();
   const isCompact = compact || size.width < 540;
-  const data = useMemo(() => createGlobeData(isCompact ? 6200 : 15000), [isCompact]);
+  const data = useMemo(() => createGlobeData(isCompact ? 3200 : 7600), [isCompact]);
   const worldPointMaterial = useMemo(() => new ShaderMaterial({
     transparent: true,
     depthWrite: false,
