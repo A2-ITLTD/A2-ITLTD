@@ -156,7 +156,7 @@ export default function ClientShowcasePage() {
             type="clients"
             label="Logo image"
             accept="image/png,image/svg+xml,image/jpeg,image/webp"
-            previewClassName="bg-white p-2 object-contain grayscale opacity-80"
+            previewClassName="bg-white p-2 object-contain"
             onImageUploaded={(url) => setPendingImageUrl(url)}
             currentImage={pendingImageUrl}
           />
@@ -204,8 +204,8 @@ export default function ClientShowcasePage() {
             </p>
             <ul className="list-disc space-y-2 pl-5 text-sm text-slate-600">
               <li>Aim for about 600x200px (wide) or 400x400px (square).</li>
-              <li>Keep the mark centred — it displays around 96px tall.</li>
-              <li>Avoid tiny text; logos appear grayscale at 80% opacity.</li>
+              <li>Keep the mark centred; it displays in an area up to 96px tall on small screens and 112px tall on larger screens.</li>
+              <li>Avoid tiny text; logos display in full color at full opacity.</li>
             </ul>
           </div>
         </div>
