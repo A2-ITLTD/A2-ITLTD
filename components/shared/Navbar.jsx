@@ -317,17 +317,18 @@ export default function Navbar() {
   return (
     <nav
       ref={navRef}
-      className={`public-navbar ${isHomePage ? "fixed inset-x-0 top-0" : "sticky top-0"} ${isHomeHero ? "home-hero-navbar" : ""} z-50 flex items-center justify-between border-b px-5 py-3.5 font-sans font-medium backdrop-blur-2xl transition-all duration-300 sm:px-8 lg:px-10 ${
+      className={`public-navbar ${isHomePage ? "fixed inset-x-0 top-0" : "sticky top-0"} ${isHomeHero ? "home-hero-navbar" : ""} z-50 w-full border-b font-sans font-medium backdrop-blur-2xl transition-all duration-300 ${
         isHomeHero
           ? "border-white/15 bg-[#07111f]/45 text-white shadow-none"
           : "border-blue-100 bg-[#EFF6FF] text-slate-800 shadow-[0_8px_24px_rgba(15,23,42,0.08)]"
       }`}
     >
-      <Link href="/" onClick={closeMenus} className="flex shrink-0 items-center">
+      <div className="mx-auto grid w-full max-w-7xl grid-cols-[1fr_auto] items-center gap-4 px-5 py-3.5 sm:px-8 lg:grid-cols-[1fr_auto_1fr] lg:px-10 xl:py-4">
+      <Link href="/" onClick={closeMenus} className="flex shrink-0 items-center justify-self-start">
         <Logo />
       </Link>
 
-      <ul className="relative hidden items-center gap-7 text-[15px] font-medium lg:flex xl:gap-9">
+      <ul className="relative hidden items-center gap-7 text-[15px] font-medium lg:flex lg:justify-self-center xl:gap-10 xl:text-base">
         <li>
           <Link href="/" className={linkClass(isActive("/"))}>
             Home
@@ -626,7 +627,7 @@ export default function Navbar() {
       <Link
         href="/contact"
         onClick={closeMenus}
-        className={`group hidden items-center gap-2 rounded-full px-5 py-3 text-base leading-[22.5px] font-semibold shadow-sm transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600 lg:flex ${
+        className={`group hidden items-center gap-2 rounded-full px-5 py-3 text-base leading-[22.5px] font-semibold shadow-sm transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600 lg:flex lg:justify-self-end xl:px-6 xl:py-3.5 xl:text-[17px] ${
           isHomeHero ? "bg-white text-slate-950 hover:bg-blue-50" : "bg-blue-700 text-white hover:bg-blue-800"
         }`}
       >
@@ -645,7 +646,7 @@ export default function Navbar() {
           setMobileMenuOpen((open) => !open);
           setOpenMobileMenu(null);
         }}
-        className={`rounded-lg p-2 transition hover:bg-slate-100/15 lg:hidden ${isHomeHero ? "text-white" : "text-slate-700"}`}
+        className={`justify-self-end rounded-lg p-2 transition hover:bg-slate-100/15 lg:hidden ${isHomeHero ? "text-white" : "text-slate-700"}`}
       >
         {mobileMenuOpen ? <FaTimes size={20} /> : <FaBars size={20} />}
       </button>
@@ -756,6 +757,7 @@ export default function Navbar() {
           </Link>
         </div>
       )}
+      </div>
     </nav>
   );
 }

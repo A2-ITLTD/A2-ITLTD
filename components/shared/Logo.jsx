@@ -13,7 +13,7 @@ const Logo = () => {
         alt={siteName ? `${siteName} Logo` : "A2it Logo"}
         width={120}
         height={40}
-        className="h-8 w-auto sm:h-9"
+        className="h-8 w-auto sm:h-9 xl:h-10"
         unoptimized
       />
     </div>

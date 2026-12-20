@@ -16,7 +16,6 @@
   --brand-accent: #c6283d;
 }
 
-.public-site-shell > nav,
 .public-site-shell .container,
 .public-site-shell [class*="max-w-7xl"][class*="mx-auto"],
 .public-site-shell [class*="max-w-6xl"][class*="mx-auto"] {
@@ -47,7 +46,7 @@
   background-clip: content-box;
 }
 
-.public-site-shell .home-hero-navbar > a:first-child img {
+.public-site-shell .home-hero-navbar > div > a:first-child img {
   filter: brightness(0) invert(1);
 }
 

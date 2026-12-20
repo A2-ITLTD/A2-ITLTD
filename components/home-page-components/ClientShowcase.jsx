@@ -48,7 +48,7 @@ export default function ClientShowcase() {
               >
                 <div className={`client-logo-track flex w-max items-center gap-3 sm:gap-4 ${rowIndex === 1 ? "client-logo-track-reverse" : ""}`}>
                   {[...row, ...row].map((logo, index) => (
-                    <div key={`${logo.src}-${index}`} className="flex h-24 w-56 shrink-0 items-center justify-center px-5 py-4 sm:h-28 sm:w-64 sm:px-7">
+                    <div key={`${logo.src}-${index}`} className="flex h-16 w-44 shrink-0 items-center justify-center px-4 py-3 sm:h-20 sm:w-52 sm:px-5">
                       <Image
                         src={logo.src}
                         alt={logo.name ? `${logo.name} logo` : `A2IT client logo ${index % row.length + 1}`}
