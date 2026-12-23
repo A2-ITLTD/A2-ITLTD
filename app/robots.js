@@ -8,17 +8,17 @@ export default function robots() {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/admin/", "/api/", "/private/", "/temp/", "/_next/", "/hrm", "/hrm/"],
+        disallow: ["/admin/", "/api/", "/private/", "/temp/", "/_next/"],
       },
       {
         userAgent: "Googlebot",
         allow: "/",
-        disallow: ["/admin/", "/api/", "/private/", "/hrm", "/hrm/"],
+        disallow: ["/admin/", "/api/", "/private/"],
       },
       {
         userAgent: "Bingbot",
         allow: "/",
-        disallow: ["/admin/", "/api/", "/private/", "/hrm", "/hrm/"],
+        disallow: ["/admin/", "/api/", "/private/"],
       },
     ],
     sitemap: `${baseUrl}/sitemap.xml`,

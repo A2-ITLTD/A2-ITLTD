@@ -9,13 +9,11 @@ import FloatingChat from "@/components/shared/FloatingChat";
 export default function RouteAwareChrome({ children }) {
   const pathname = usePathname();
   const isDashboardRoute = pathname?.startsWith("/dashboard");
-  // The HRM module ships its own chrome (sidebar + topbar) under /hrm.
-  const isHrmRoute = pathname === "/hrm" || pathname?.startsWith("/hrm/");
   const isLoginRoute = pathname === "/login" || pathname === "/login/";
   const isThankYouRoute =
     pathname === "/thank-you" || pathname === "/thank-you/";
 
-  if (isDashboardRoute || isHrmRoute || isLoginRoute || isThankYouRoute) {
+  if (isDashboardRoute || isLoginRoute || isThankYouRoute) {
     return <>{children}</>;
   }
 

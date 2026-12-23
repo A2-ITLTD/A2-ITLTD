@@ -39,7 +39,7 @@ const MiniDonut = ({ value, label }) => (
 export default function Page() {
   const router = useRouter();
   const { login } = useAuth();
-  const { logo, siteName } = useSiteSettings();
+  const { logo, siteName, hrmUrl } = useSiteSettings();
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -342,15 +342,19 @@ export default function Page() {
             </button>
           </form>
 
-          <p className="mt-8 text-center text-sm text-slate-500">
-            HRM employee?{" "}
-            <Link
-              href="/hrm/staff-login"
-              className="font-medium text-[#2563eb] hover:underline"
-            >
-              Go to HRM login
-            </Link>
-          </p>
+          {hrmUrl ? (
+            <p className="mt-8 text-center text-sm text-slate-500">
+              HRM employee?{" "}
+              <a
+                href={hrmUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-[#2563eb] hover:underline"
+              >
+                Go to HRM login
+              </a>
+            </p>
+          ) : null}
         </div>
       </section>
     </main>

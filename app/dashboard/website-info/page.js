@@ -19,6 +19,7 @@ const EMPTY = {
   address: "",
   latitude: "",
   longitude: "",
+  hrmUrl: "",
   social: {
     facebook: "",
     twitter: "",
@@ -306,6 +307,20 @@ export default function WebsiteInfoPage() {
                 />
               ))}
             </div>
+          </Card>
+
+          <Card
+            title="HRM portal"
+            description="External HRM login link shown on the dashboard login page (opens in a new tab). Leave blank to hide it."
+          >
+            <Input
+              id="site-hrm-url"
+              label="HRM login URL"
+              type="url"
+              value={form.hrmUrl || ""}
+              onChange={(event) => set("hrmUrl", event.target.value)}
+              placeholder="https://hrm.a2itltd.com"
+            />
           </Card>
 
           <div>
